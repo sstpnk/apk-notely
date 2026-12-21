@@ -3,11 +3,17 @@
     <style name="Theme.Notely.Light" parent="android:style/Theme.Material.Light.NoActionBar">
         <item name="android:fontFamily">sans</item>
         <item name="android:colorAccent">#627FB9</item>
+        <item name="android:colorBackground">#FFFFFF</item>
+        <item name="android:textColorPrimary">#202124</item>
+        <item name="android:textColorSecondary">#5F6368</item>
         <item name="android:windowActionModeOverlay">true</item>
     </style>
     <style name="Theme.Notely.Dark" parent="android:style/Theme.Material.NoActionBar">
         <item name="android:fontFamily">sans</item>
         <item name="android:colorAccent">#A7C2FF</item>
+        <item name="android:colorBackground">#111216</item>
+        <item name="android:textColorPrimary">#EFEEF5</item>
+        <item name="android:textColorSecondary">#B9B8C2</item>
         <item name="android:windowActionModeOverlay">true</item>
     </style>
 </resources>

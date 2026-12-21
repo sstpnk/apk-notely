@@ -11,6 +11,8 @@ import android.webkit.CookieManager
 import android.webkit.WebResourceRequest
 import android.webkit.WebView
 import android.webkit.WebViewClient
+import android.webkit.WebSettings
+import android.webkit.WebStorage
 
 /** Isolated Google sign-in; the Keep interface itself is never loaded here. */
 class GoogleLoginActivity : Activity() {
@@ -39,6 +41,8 @@ class GoogleLoginActivity : Activity() {
         browser = WebView(this)
         browser.settings.javaScriptEnabled = true
         browser.settings.domStorageEnabled = true
+        browser.settings.cacheMode = WebSettings.LOAD_NO_CACHE
+        browser.settings.saveFormData = false
         browser.settings.userAgentString += " MinuteMaid"
         browser.webViewClient = object : WebViewClient() {
             override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean {
@@ -63,7 +67,11 @@ class GoogleLoginActivity : Activity() {
 
     override fun onDestroy() {
         handler.removeCallbacksAndMessages(null)
-        if (!finished) CookieManager.getInstance().removeAllCookies(null)
+        CookieManager.getInstance().removeAllCookies { CookieManager.getInstance().flush() }
+        browser.stopLoading()
+        browser.clearCache(true)
+        browser.clearHistory()
+        WebStorage.getInstance().deleteAllData()
         browser.destroy()
         super.onDestroy()
     }

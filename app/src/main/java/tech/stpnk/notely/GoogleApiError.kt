@@ -3,13 +3,13 @@ package tech.stpnk.notely
 import org.json.JSONObject
 
 internal object GoogleApiError {
-    fun describe(httpCode: Int, body: String, accountName: String, token: String, apiKey: String = ""): String {
+    fun describe(httpCode: Int, body: String, accountName: String, token: String, apiKey: String = "", service: String = "Google Keep"): String {
         val error = try {
             JSONObject(body).optJSONObject("error")
         } catch (_: org.json.JSONException) {
             null
         }
-        val fields = mutableListOf("Google Keep отклонил запрос: HTTP $httpCode.")
+        val fields = mutableListOf("$service отклонил запрос: HTTP $httpCode.")
         if (error == null) return fields.joinToString("\n")
 
         fun safe(value: String): String {

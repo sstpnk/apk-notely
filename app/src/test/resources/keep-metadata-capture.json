@@ -1,0 +1,1172 @@
+{
+  "4": {
+    "request": {
+      "nodes": [],
+      "userInfo": {
+        "settings": {
+          "singleSettings": [
+            {
+              "type": "GLOBAL_CHECKED_LIST_ITEMS_POLICY",
+              "globalCheckedListItemsPolicyValue": "GRAVEYARD"
+            },
+            {
+              "type": "GLOBAL_NEW_LIST_ITEM_PLACEMENT",
+              "globalNewListItemPlacementValue": "BOTTOM"
+            },
+            {
+              "type": "SHARING_ENABLED",
+              "sharingEnabledValue": false
+            },
+            {
+              "type": "WEB_EMBEDS_ENABLED",
+              "webEmbedsEnabledValue": false
+            },
+            {
+              "type": "WEB_APP_THEME",
+              "webAppThemeValue": "DARK"
+            }
+          ]
+        },
+        "timestamps": {
+          "kind": "notes#timestamps",
+          "created": "2030-01-02T03:04:05.000Z",
+          "deleted": "1970-01-01T00:00:00.000Z",
+          "trashed": "1970-01-01T00:00:00.000Z",
+          "updated": "2030-01-02T03:04:05.000Z",
+          "userEdited": "1970-01-01T00:00:00.000Z"
+        },
+        "remindersMigrationData": {
+          "remindersMigrationState": "value-1",
+          "enteredPhase1Time": {
+            "seconds": "value-2",
+            "nanos": 97596000
+          },
+          "enteredPhase2Time": {
+            "seconds": "value-3",
+            "nanos": 270364000
+          },
+          "firstMigrationAttemptTime": {
+            "seconds": "value-4",
+            "nanos": 710799000
+          },
+          "migratedRemindersCount": "value-5",
+          "migratedCompletedRemindersCount": "value-6",
+          "deletedRemindersCount": 0,
+          "lastRunNumRemainingReminders": "value-6",
+          "migrationsRun": "value-5",
+          "locationRemindersOnEnteringPhase1Count": 0,
+          "migratedLocationRemindersCount": 0,
+          "deletedRemindersTasksDisabledCount": 0,
+          "deletedRemindersOverLimitsCount": 0
+        },
+        "labels": [
+          {
+            "mainId": "value-7",
+            "mergedIds": [],
+            "name": "value-8",
+            "revision": 0,
+            "timestamps": {
+              "kind": "notes#timestamps",
+              "created": "2030-01-02T03:04:05.000Z",
+              "deleted": "1970-01-01T00:00:00.000Z",
+              "trashed": "1970-01-01T00:00:00.000Z",
+              "updated": "2030-01-02T03:04:05.000Z",
+              "userEdited": "2030-01-02T03:04:05.000Z"
+            },
+            "lastMerged": "1970-01-01T00:00:00.000Z"
+          }
+        ]
+      }
+    },
+    "response": {
+      "kind": "value-9",
+      "userInfo": {
+        "timestamps": {
+          "kind": "notes#timestamps",
+          "created": "2030-01-02T03:04:05.000Z"
+        },
+        "settings": {
+          "singleSettings": [
+            {
+              "type": "GLOBAL_CHECKED_LIST_ITEMS_POLICY",
+              "applicablePlatforms": [
+                "ANDROID",
+                "WEB",
+                "value-10",
+                "IOS",
+                "value-11"
+              ],
+              "globalCheckedListItemsPolicyValue": "GRAVEYARD"
+            },
+            {
+              "type": "GLOBAL_NEW_LIST_ITEM_PLACEMENT",
+              "applicablePlatforms": [
+                "ANDROID",
+                "WEB",
+                "value-10",
+                "IOS",
+                "value-11"
+              ],
+              "globalNewListItemPlacementValue": "BOTTOM"
+            },
+            {
+              "type": "LAYOUT_STYLE",
+              "layoutStyleValue": "GRID",
+              "applicablePlatforms": [
+                "ANDROID",
+                "WEB",
+                "value-10",
+                "IOS",
+                "value-11"
+              ]
+            },
+            {
+              "type": "SHARING_ENABLED",
+              "applicablePlatforms": [
+                "ANDROID",
+                "WEB",
+                "value-10",
+                "IOS",
+                "value-11"
+              ],
+              "sharingEnabledValue": false
+            },
+            {
+              "type": "WEB_EMBEDS_ENABLED",
+              "applicablePlatforms": [
+                "ANDROID",
+                "WEB",
+                "value-10",
+                "IOS",
+                "value-11"
+              ],
+              "webEmbedsEnabledValue": false
+            },
+            {
+              "type": "WEB_APP_THEME",
+              "applicablePlatforms": [
+                "ANDROID",
+                "WEB",
+                "value-10",
+                "IOS",
+                "value-11"
+              ],
+              "webAppThemeValue": "DARK"
+            }
+          ]
+        },
+        "labels": [
+          {
+            "name": "value-8",
+            "mainId": "value-7",
+            "timestamps": {
+              "created": "2030-01-02T03:04:05.000Z",
+              "updated": "2030-01-02T03:04:05.000Z"
+            }
+          }
+        ],
+        "remindersMigrationData": {
+          "remindersMigrationState": "value-1",
+          "enteredPhase1Time": "2030-01-02T03:04:05.000Z",
+          "enteredPhase2Time": "2030-01-02T03:04:05.000Z",
+          "firstMigrationAttemptTime": "2030-01-02T03:04:05.000Z",
+          "migratedRemindersCount": "value-5",
+          "migratedCompletedRemindersCount": "value-6",
+          "lastRunNumRemainingReminders": "value-6",
+          "migrationsRun": "value-5",
+          "locationRemindersOnEnteringPhase1Count": "value-6",
+          "migratedLocationRemindersCount": "value-6"
+        }
+      },
+      "truncated": false,
+      "incremental": true,
+      "upgradeRecommended": false,
+      "forceFullResync": false
+    }
+  },
+  "6": {
+    "request": {
+      "nodes": [],
+      "userInfo": {
+        "settings": {
+          "singleSettings": [
+            {
+              "type": "GLOBAL_CHECKED_LIST_ITEMS_POLICY",
+              "globalCheckedListItemsPolicyValue": "GRAVEYARD"
+            },
+            {
+              "type": "GLOBAL_NEW_LIST_ITEM_PLACEMENT",
+              "globalNewListItemPlacementValue": "BOTTOM"
+            },
+            {
+              "type": "SHARING_ENABLED",
+              "sharingEnabledValue": false
+            },
+            {
+              "type": "WEB_EMBEDS_ENABLED",
+              "webEmbedsEnabledValue": false
+            },
+            {
+              "type": "WEB_APP_THEME",
+              "webAppThemeValue": "DARK"
+            }
+          ]
+        },
+        "timestamps": {
+          "kind": "notes#timestamps",
+          "created": "2030-01-02T03:04:05.000Z",
+          "deleted": "1970-01-01T00:00:00.000Z",
+          "trashed": "1970-01-01T00:00:00.000Z",
+          "updated": "2030-01-02T03:04:05.000Z",
+          "userEdited": "1970-01-01T00:00:00.000Z"
+        },
+        "remindersMigrationData": {
+          "remindersMigrationState": "value-1",
+          "enteredPhase1Time": "2030-01-02T03:04:05.000Z",
+          "enteredPhase2Time": "2030-01-02T03:04:05.000Z",
+          "firstMigrationAttemptTime": "2030-01-02T03:04:05.000Z",
+          "migratedRemindersCount": "value-5",
+          "migratedCompletedRemindersCount": "value-6",
+          "deletedRemindersCount": 0,
+          "lastRunNumRemainingReminders": "value-6",
+          "migrationsRun": "value-5",
+          "locationRemindersOnEnteringPhase1Count": 0,
+          "migratedLocationRemindersCount": 0,
+          "deletedRemindersTasksDisabledCount": 0,
+          "deletedRemindersOverLimitsCount": 0
+        },
+        "labels": [
+          {
+            "mainId": "value-7",
+            "mergedIds": [],
+            "name": "value-8",
+            "revision": 0,
+            "timestamps": {
+              "kind": "notes#timestamps",
+              "created": "2030-01-02T03:04:05.000Z",
+              "deleted": "1970-01-01T00:00:00.000Z",
+              "trashed": "1970-01-01T00:00:00.000Z",
+              "updated": "2030-01-02T03:04:05.000Z",
+              "userEdited": "2030-01-02T03:04:05.000Z"
+            },
+            "lastMerged": "1970-01-01T00:00:00.000Z"
+          },
+          {
+            "mainId": "value-12",
+            "mergedIds": [],
+            "name": "value-13",
+            "revision": 0,
+            "timestamps": {
+              "kind": "notes#timestamps",
+              "created": "2030-01-02T03:04:05.000Z",
+              "deleted": "1970-01-01T00:00:00.000Z",
+              "trashed": "1970-01-01T00:00:00.000Z",
+              "updated": "2030-01-02T03:04:05.000Z",
+              "userEdited": "2030-01-02T03:04:05.000Z"
+            },
+            "lastMerged": "1970-01-01T00:00:00.000Z"
+          }
+        ]
+      }
+    },
+    "response": {
+      "kind": "value-9",
+      "userInfo": {
+        "timestamps": {
+          "kind": "notes#timestamps",
+          "created": "2030-01-02T03:04:05.000Z"
+        },
+        "settings": {
+          "singleSettings": [
+            {
+              "type": "GLOBAL_CHECKED_LIST_ITEMS_POLICY",
+              "applicablePlatforms": [
+                "ANDROID",
+                "WEB",
+                "value-10",
+                "IOS",
+                "value-11"
+              ],
+              "globalCheckedListItemsPolicyValue": "GRAVEYARD"
+            },
+            {
+              "type": "GLOBAL_NEW_LIST_ITEM_PLACEMENT",
+              "applicablePlatforms": [
+                "ANDROID",
+                "WEB",
+                "value-10",
+                "IOS",
+                "value-11"
+              ],
+              "globalNewListItemPlacementValue": "BOTTOM"
+            },
+            {
+              "type": "LAYOUT_STYLE",
+              "layoutStyleValue": "GRID",
+              "applicablePlatforms": [
+                "ANDROID",
+                "WEB",
+                "value-10",
+                "IOS",
+                "value-11"
+              ]
+            },
+            {
+              "type": "SHARING_ENABLED",
+              "applicablePlatforms": [
+                "ANDROID",
+                "WEB",
+                "value-10",
+                "IOS",
+                "value-11"
+              ],
+              "sharingEnabledValue": false
+            },
+            {
+              "type": "WEB_EMBEDS_ENABLED",
+              "applicablePlatforms": [
+                "ANDROID",
+                "WEB",
+                "value-10",
+                "IOS",
+                "value-11"
+              ],
+              "webEmbedsEnabledValue": false
+            },
+            {
+              "type": "WEB_APP_THEME",
+              "applicablePlatforms": [
+                "ANDROID",
+                "WEB",
+                "value-10",
+                "IOS",
+                "value-11"
+              ],
+              "webAppThemeValue": "DARK"
+            }
+          ]
+        },
+        "labels": [
+          {
+            "name": "value-8",
+            "mainId": "value-7",
+            "timestamps": {
+              "created": "2030-01-02T03:04:05.000Z",
+              "updated": "2030-01-02T03:04:05.000Z"
+            }
+          },
+          {
+            "name": "value-13",
+            "mainId": "value-12",
+            "timestamps": {
+              "created": "2030-01-02T03:04:05.000Z",
+              "updated": "2030-01-02T03:04:05.000Z"
+            }
+          }
+        ],
+        "remindersMigrationData": {
+          "remindersMigrationState": "value-1",
+          "enteredPhase1Time": "2030-01-02T03:04:05.000Z",
+          "enteredPhase2Time": "2030-01-02T03:04:05.000Z",
+          "firstMigrationAttemptTime": "2030-01-02T03:04:05.000Z",
+          "migratedRemindersCount": "value-5",
+          "migratedCompletedRemindersCount": "value-6",
+          "lastRunNumRemainingReminders": "value-6",
+          "migrationsRun": "value-5",
+          "locationRemindersOnEnteringPhase1Count": "value-6",
+          "migratedLocationRemindersCount": "value-6"
+        }
+      },
+      "truncated": false,
+      "incremental": true,
+      "upgradeRecommended": false,
+      "forceFullResync": false
+    }
+  },
+  "9": {
+    "request": {
+      "nodes": [
+        {
+          "id": "value-14",
+          "kind": "notes#node",
+          "parentId": "root",
+          "timestamps": {
+            "kind": "notes#timestamps",
+            "created": "2030-01-02T03:04:05.000Z",
+            "deleted": "1970-01-01T00:00:00.000Z",
+            "trashed": "1970-01-01T00:00:00.000Z",
+            "updated": "2030-01-02T03:04:05.000Z",
+            "userEdited": "2030-01-02T03:04:05.000Z"
+          },
+          "type": "LIST",
+          "trashState": 0,
+          "serverId": "value-15",
+          "deletionState": 0,
+          "sortValue": 81788929,
+          "baseVersion": "value-6",
+          "title": "value-16",
+          "isArchived": false,
+          "isPinned": true,
+          "background": {
+            "name": "value-17",
+            "origin": "value-18"
+          },
+          "nodeSettings": {
+            "graveyardState": "value-19"
+          },
+          "tasks": [],
+          "labelIds": [
+            {
+              "labelId": "value-7",
+              "deleted": "2030-01-02T03:04:05.000Z"
+            }
+          ],
+          "clientChanges": {
+            "clientRevision": "value-20",
+            "commandBundles": []
+          }
+        }
+      ],
+      "userInfo": {
+        "settings": {
+          "singleSettings": [
+            {
+              "type": "GLOBAL_CHECKED_LIST_ITEMS_POLICY",
+              "globalCheckedListItemsPolicyValue": "GRAVEYARD"
+            },
+            {
+              "type": "GLOBAL_NEW_LIST_ITEM_PLACEMENT",
+              "globalNewListItemPlacementValue": "BOTTOM"
+            },
+            {
+              "type": "SHARING_ENABLED",
+              "sharingEnabledValue": false
+            },
+            {
+              "type": "WEB_EMBEDS_ENABLED",
+              "webEmbedsEnabledValue": false
+            },
+            {
+              "type": "WEB_APP_THEME",
+              "webAppThemeValue": "DARK"
+            }
+          ]
+        },
+        "timestamps": {
+          "kind": "notes#timestamps",
+          "created": "2030-01-02T03:04:05.000Z",
+          "deleted": "1970-01-01T00:00:00.000Z",
+          "trashed": "1970-01-01T00:00:00.000Z",
+          "updated": "2030-01-02T03:04:05.000Z",
+          "userEdited": "1970-01-01T00:00:00.000Z"
+        },
+        "remindersMigrationData": {
+          "remindersMigrationState": "value-1",
+          "enteredPhase1Time": "2030-01-02T03:04:05.000Z",
+          "enteredPhase2Time": "2030-01-02T03:04:05.000Z",
+          "firstMigrationAttemptTime": "2030-01-02T03:04:05.000Z",
+          "migratedRemindersCount": "value-5",
+          "migratedCompletedRemindersCount": "value-6",
+          "deletedRemindersCount": 0,
+          "lastRunNumRemainingReminders": "value-6",
+          "migrationsRun": "value-5",
+          "locationRemindersOnEnteringPhase1Count": 0,
+          "migratedLocationRemindersCount": 0,
+          "deletedRemindersTasksDisabledCount": 0,
+          "deletedRemindersOverLimitsCount": 0
+        },
+        "labels": [
+          {
+            "mainId": "value-7",
+            "mergedIds": [],
+            "name": "value-8",
+            "revision": 0,
+            "timestamps": {
+              "kind": "notes#timestamps",
+              "created": "2030-01-02T03:04:05.000Z",
+              "deleted": "2030-01-02T03:04:05.000Z",
+              "trashed": "1970-01-01T00:00:00.000Z",
+              "updated": "2030-01-02T03:04:05.000Z",
+              "userEdited": "2030-01-02T03:04:05.000Z"
+            },
+            "lastMerged": "1970-01-01T00:00:00.000Z"
+          },
+          {
+            "mainId": "value-12",
+            "mergedIds": [],
+            "name": "value-13",
+            "revision": 0,
+            "timestamps": {
+              "kind": "notes#timestamps",
+              "created": "2030-01-02T03:04:05.000Z",
+              "deleted": "1970-01-01T00:00:00.000Z",
+              "trashed": "1970-01-01T00:00:00.000Z",
+              "updated": "2030-01-02T03:04:05.000Z",
+              "userEdited": "2030-01-02T03:04:05.000Z"
+            },
+            "lastMerged": "1970-01-01T00:00:00.000Z"
+          }
+        ]
+      }
+    },
+    "response": {
+      "kind": "value-9",
+      "userInfo": {
+        "timestamps": {
+          "kind": "notes#timestamps",
+          "created": "2030-01-02T03:04:05.000Z"
+        },
+        "settings": {
+          "singleSettings": [
+            {
+              "type": "GLOBAL_CHECKED_LIST_ITEMS_POLICY",
+              "applicablePlatforms": [
+                "ANDROID",
+                "WEB",
+                "value-10",
+                "IOS",
+                "value-11"
+              ],
+              "globalCheckedListItemsPolicyValue": "GRAVEYARD"
+            },
+            {
+              "type": "GLOBAL_NEW_LIST_ITEM_PLACEMENT",
+              "applicablePlatforms": [
+                "ANDROID",
+                "WEB",
+                "value-10",
+                "IOS",
+                "value-11"
+              ],
+              "globalNewListItemPlacementValue": "BOTTOM"
+            },
+            {
+              "type": "LAYOUT_STYLE",
+              "layoutStyleValue": "GRID",
+              "applicablePlatforms": [
+                "ANDROID",
+                "WEB",
+                "value-10",
+                "IOS",
+                "value-11"
+              ]
+            },
+            {
+              "type": "SHARING_ENABLED",
+              "applicablePlatforms": [
+                "ANDROID",
+                "WEB",
+                "value-10",
+                "IOS",
+                "value-11"
+              ],
+              "sharingEnabledValue": false
+            },
+            {
+              "type": "WEB_EMBEDS_ENABLED",
+              "applicablePlatforms": [
+                "ANDROID",
+                "WEB",
+                "value-10",
+                "IOS",
+                "value-11"
+              ],
+              "webEmbedsEnabledValue": false
+            },
+            {
+              "type": "WEB_APP_THEME",
+              "applicablePlatforms": [
+                "ANDROID",
+                "WEB",
+                "value-10",
+                "IOS",
+                "value-11"
+              ],
+              "webAppThemeValue": "DARK"
+            }
+          ]
+        },
+        "labels": [
+          {
+            "name": "value-13",
+            "mainId": "value-12",
+            "timestamps": {
+              "created": "2030-01-02T03:04:05.000Z",
+              "updated": "2030-01-02T03:04:05.000Z"
+            }
+          }
+        ],
+        "remindersMigrationData": {
+          "remindersMigrationState": "value-1",
+          "enteredPhase1Time": "2030-01-02T03:04:05.000Z",
+          "enteredPhase2Time": "2030-01-02T03:04:05.000Z",
+          "firstMigrationAttemptTime": "2030-01-02T03:04:05.000Z",
+          "migratedRemindersCount": "value-5",
+          "migratedCompletedRemindersCount": "value-6",
+          "lastRunNumRemainingReminders": "value-6",
+          "migrationsRun": "value-5",
+          "locationRemindersOnEnteringPhase1Count": "value-6",
+          "migratedLocationRemindersCount": "value-6"
+        }
+      },
+      "nodes": [
+        {
+          "kind": "notes#node",
+          "id": "value-14",
+          "serverId": "value-15",
+          "parentId": "root",
+          "type": "LIST",
+          "timestamps": {
+            "kind": "notes#timestamps",
+            "created": "2030-01-02T03:04:05.000Z",
+            "updated": "2030-01-02T03:04:05.000Z",
+            "trashed": "1970-01-01T00:00:00.000Z",
+            "userEdited": "2030-01-02T03:04:05.000Z"
+          },
+          "title": "value-16",
+          "nodeSettings": {
+            "newListItemPlacement": "BOTTOM",
+            "checkedListItemsPolicy": "GRAVEYARD",
+            "graveyardState": "value-19"
+          },
+          "isArchived": false,
+          "isPinned": true,
+          "sortValue": "value-21",
+          "annotationsGroup": {
+            "kind": "notes#annotationsGroup"
+          },
+          "lastModifierEmail": "value-22",
+          "moved": "value-5",
+          "background": {
+            "name": "value-17",
+            "origin": "value-18"
+          },
+          "xplatModel": true,
+          "representation": "value-23"
+        }
+      ],
+      "truncated": false,
+      "incremental": true,
+      "upgradeRecommended": false,
+      "forceFullResync": false,
+      "writeResults": [
+        {
+          "id": "value-14",
+          "status": "SUCCESS"
+        }
+      ]
+    }
+  },
+  "10": {
+    "request": {
+      "nodes": [],
+      "userInfo": {
+        "settings": {
+          "singleSettings": [
+            {
+              "type": "GLOBAL_CHECKED_LIST_ITEMS_POLICY",
+              "globalCheckedListItemsPolicyValue": "GRAVEYARD"
+            },
+            {
+              "type": "GLOBAL_NEW_LIST_ITEM_PLACEMENT",
+              "globalNewListItemPlacementValue": "BOTTOM"
+            },
+            {
+              "type": "SHARING_ENABLED",
+              "sharingEnabledValue": false
+            },
+            {
+              "type": "WEB_EMBEDS_ENABLED",
+              "webEmbedsEnabledValue": false
+            },
+            {
+              "type": "WEB_APP_THEME",
+              "webAppThemeValue": "DARK"
+            }
+          ]
+        },
+        "timestamps": {
+          "kind": "notes#timestamps",
+          "created": "2030-01-02T03:04:05.000Z",
+          "deleted": "1970-01-01T00:00:00.000Z",
+          "trashed": "1970-01-01T00:00:00.000Z",
+          "updated": "2030-01-02T03:04:05.000Z",
+          "userEdited": "1970-01-01T00:00:00.000Z"
+        },
+        "remindersMigrationData": {
+          "remindersMigrationState": "value-1",
+          "enteredPhase1Time": "2030-01-02T03:04:05.000Z",
+          "enteredPhase2Time": "2030-01-02T03:04:05.000Z",
+          "firstMigrationAttemptTime": "2030-01-02T03:04:05.000Z",
+          "migratedRemindersCount": "value-5",
+          "migratedCompletedRemindersCount": "value-6",
+          "deletedRemindersCount": 0,
+          "lastRunNumRemainingReminders": "value-6",
+          "migrationsRun": "value-5",
+          "locationRemindersOnEnteringPhase1Count": 0,
+          "migratedLocationRemindersCount": 0,
+          "deletedRemindersTasksDisabledCount": 0,
+          "deletedRemindersOverLimitsCount": 0
+        },
+        "labels": [
+          {
+            "mainId": "value-12",
+            "mergedIds": [],
+            "name": "value-13",
+            "revision": 0,
+            "timestamps": {
+              "kind": "notes#timestamps",
+              "created": "2030-01-02T03:04:05.000Z",
+              "deleted": "2030-01-02T03:04:05.000Z",
+              "trashed": "1970-01-01T00:00:00.000Z",
+              "updated": "2030-01-02T03:04:05.000Z",
+              "userEdited": "2030-01-02T03:04:05.000Z"
+            },
+            "lastMerged": "1970-01-01T00:00:00.000Z"
+          }
+        ]
+      }
+    },
+    "response": {
+      "kind": "value-9",
+      "userInfo": {
+        "timestamps": {
+          "kind": "notes#timestamps",
+          "created": "2030-01-02T03:04:05.000Z"
+        },
+        "settings": {
+          "singleSettings": [
+            {
+              "type": "GLOBAL_CHECKED_LIST_ITEMS_POLICY",
+              "applicablePlatforms": [
+                "ANDROID",
+                "WEB",
+                "value-10",
+                "IOS",
+                "value-11"
+              ],
+              "globalCheckedListItemsPolicyValue": "GRAVEYARD"
+            },
+            {
+              "type": "GLOBAL_NEW_LIST_ITEM_PLACEMENT",
+              "applicablePlatforms": [
+                "ANDROID",
+                "WEB",
+                "value-10",
+                "IOS",
+                "value-11"
+              ],
+              "globalNewListItemPlacementValue": "BOTTOM"
+            },
+            {
+              "type": "LAYOUT_STYLE",
+              "layoutStyleValue": "GRID",
+              "applicablePlatforms": [
+                "ANDROID",
+                "WEB",
+                "value-10",
+                "IOS",
+                "value-11"
+              ]
+            },
+            {
+              "type": "SHARING_ENABLED",
+              "applicablePlatforms": [
+                "ANDROID",
+                "WEB",
+                "value-10",
+                "IOS",
+                "value-11"
+              ],
+              "sharingEnabledValue": false
+            },
+            {
+              "type": "WEB_EMBEDS_ENABLED",
+              "applicablePlatforms": [
+                "ANDROID",
+                "WEB",
+                "value-10",
+                "IOS",
+                "value-11"
+              ],
+              "webEmbedsEnabledValue": false
+            },
+            {
+              "type": "WEB_APP_THEME",
+              "applicablePlatforms": [
+                "ANDROID",
+                "WEB",
+                "value-10",
+                "IOS",
+                "value-11"
+              ],
+              "webAppThemeValue": "DARK"
+            }
+          ]
+        },
+        "remindersMigrationData": {
+          "remindersMigrationState": "value-1",
+          "enteredPhase1Time": "2030-01-02T03:04:05.000Z",
+          "enteredPhase2Time": "2030-01-02T03:04:05.000Z",
+          "firstMigrationAttemptTime": "2030-01-02T03:04:05.000Z",
+          "migratedRemindersCount": "value-5",
+          "migratedCompletedRemindersCount": "value-6",
+          "lastRunNumRemainingReminders": "value-6",
+          "migrationsRun": "value-5",
+          "locationRemindersOnEnteringPhase1Count": "value-6",
+          "migratedLocationRemindersCount": "value-6"
+        }
+      },
+      "truncated": false,
+      "incremental": true,
+      "upgradeRecommended": false,
+      "forceFullResync": false
+    }
+  },
+  "53": {
+    "request": {
+      "nodes": [
+        {
+          "id": "value-24",
+          "kind": "notes#node",
+          "parentId": "root",
+          "timestamps": {
+            "kind": "notes#timestamps",
+            "created": "2030-01-02T03:04:05.000Z",
+            "deleted": "1970-01-01T00:00:00.000Z",
+            "trashed": "1970-01-01T00:00:00.000Z",
+            "updated": "2030-01-02T03:04:05.000Z",
+            "userEdited": "2030-01-02T03:04:05.000Z"
+          },
+          "type": "NOTE",
+          "trashState": 0,
+          "serverId": "value-25",
+          "deletionState": 0,
+          "sortValue": 85983233,
+          "baseVersion": "value-6",
+          "title": "",
+          "isArchived": false,
+          "isPinned": false,
+          "nodeSettings": {
+            "graveyardState": "value-19"
+          },
+          "tasks": [
+            {
+              "taskId": "value-26",
+              "deleted": true
+            }
+          ],
+          "clientChanges": {
+            "clientRevision": "value-27",
+            "commandBundles": []
+          }
+        }
+      ]
+    },
+    "response": {
+      "kind": "value-9",
+      "nodes": [
+        {
+          "kind": "notes#node",
+          "id": "value-24",
+          "serverId": "value-25",
+          "parentId": "root",
+          "type": "NOTE",
+          "timestamps": {
+            "kind": "notes#timestamps",
+            "created": "2030-01-02T03:04:05.000Z",
+            "updated": "2030-01-02T03:04:05.000Z",
+            "trashed": "1970-01-01T00:00:00.000Z",
+            "userEdited": "2030-01-02T03:04:05.000Z"
+          },
+          "title": "",
+          "nodeSettings": {
+            "newListItemPlacement": "BOTTOM",
+            "checkedListItemsPolicy": "GRAVEYARD",
+            "graveyardState": "value-19"
+          },
+          "isArchived": false,
+          "isPinned": false,
+          "sortValue": "value-28",
+          "annotationsGroup": {
+            "kind": "notes#annotationsGroup"
+          },
+          "lastModifierEmail": "value-22",
+          "moved": "value-5",
+          "tasks": [
+            {
+              "taskId": "value-26",
+              "deleted": true
+            }
+          ],
+          "xplatModel": true,
+          "representation": "value-23"
+        }
+      ],
+      "truncated": false,
+      "incremental": true,
+      "upgradeRecommended": false,
+      "forceFullResync": false,
+      "writeResults": [
+        {
+          "id": "value-24",
+          "status": "SUCCESS"
+        }
+      ]
+    }
+  },
+  "62": {
+    "request": {
+      "nodes": [
+        {
+          "id": "value-29",
+          "kind": "notes#node",
+          "parentId": "root",
+          "timestamps": {
+            "kind": "notes#timestamps",
+            "created": "2030-01-02T03:04:05.000Z",
+            "deleted": "1970-01-01T00:00:00.000Z",
+            "trashed": "1970-01-01T00:00:00.000Z",
+            "updated": "2030-01-02T03:04:05.000Z",
+            "userEdited": "2030-01-02T03:04:05.000Z"
+          },
+          "type": "NOTE",
+          "trashState": -1,
+          "serverId": "value-30",
+          "deletionState": 0,
+          "sortValue": 87031809,
+          "baseVersion": "value-6",
+          "title": "",
+          "isArchived": false,
+          "isPinned": false,
+          "nodeSettings": {
+            "graveyardState": "value-19"
+          },
+          "tasks": [
+            {
+              "taskId": "value-31",
+              "deleted": true
+            }
+          ],
+          "clientChanges": {
+            "clientRevision": "value-32",
+            "commandBundles": []
+          }
+        }
+      ]
+    },
+    "response": {
+      "kind": "value-9",
+      "nodes": [
+        {
+          "kind": "notes#node",
+          "id": "value-29",
+          "serverId": "value-30",
+          "parentId": "root",
+          "type": "NOTE",
+          "timestamps": {
+            "kind": "notes#timestamps",
+            "created": "2030-01-02T03:04:05.000Z",
+            "updated": "2030-01-02T03:04:05.000Z",
+            "trashed": "1970-01-01T00:00:00.000Z",
+            "userEdited": "2030-01-02T03:04:05.000Z"
+          },
+          "title": "",
+          "nodeSettings": {
+            "newListItemPlacement": "BOTTOM",
+            "checkedListItemsPolicy": "GRAVEYARD",
+            "graveyardState": "value-19"
+          },
+          "isArchived": false,
+          "isPinned": false,
+          "sortValue": "value-33",
+          "annotationsGroup": {
+            "kind": "notes#annotationsGroup"
+          },
+          "lastModifierEmail": "value-22",
+          "moved": "value-5",
+          "tasks": [
+            {
+              "taskId": "value-31",
+              "deleted": true
+            }
+          ],
+          "xplatModel": true,
+          "representation": "value-23"
+        }
+      ],
+      "truncated": false,
+      "incremental": true,
+      "upgradeRecommended": false,
+      "forceFullResync": false,
+      "writeResults": [
+        {
+          "id": "value-29",
+          "status": "SUCCESS"
+        }
+      ]
+    }
+  },
+  "65": {
+    "request": {
+      "nodes": [
+        {
+          "id": "value-29",
+          "kind": "notes#node",
+          "parentId": "root",
+          "timestamps": {
+            "kind": "notes#timestamps",
+            "created": "2030-01-02T03:04:05.000Z",
+            "deleted": "1970-01-01T00:00:00.000Z",
+            "trashed": "2030-01-02T03:04:05.000Z",
+            "updated": "2030-01-02T03:04:05.000Z",
+            "userEdited": "2030-01-02T03:04:05.000Z"
+          },
+          "type": "NOTE",
+          "trashState": 1,
+          "serverId": "value-30",
+          "deletionState": 0,
+          "sortValue": 87031809,
+          "baseVersion": "value-6",
+          "title": "",
+          "isArchived": false,
+          "isPinned": false,
+          "nodeSettings": {
+            "graveyardState": "value-19"
+          },
+          "tasks": [],
+          "clientChanges": {
+            "clientRevision": "value-32",
+            "commandBundles": []
+          }
+        }
+      ]
+    },
+    "response": {
+      "kind": "value-9",
+      "nodes": [
+        {
+          "kind": "notes#node",
+          "id": "value-29",
+          "serverId": "value-30",
+          "parentId": "root",
+          "type": "NOTE",
+          "timestamps": {
+            "kind": "notes#timestamps",
+            "created": "2030-01-02T03:04:05.000Z",
+            "updated": "2030-01-02T03:04:05.000Z",
+            "trashed": "2030-01-02T03:04:05.000Z",
+            "userEdited": "2030-01-02T03:04:05.000Z"
+          },
+          "title": "",
+          "nodeSettings": {
+            "newListItemPlacement": "BOTTOM",
+            "checkedListItemsPolicy": "GRAVEYARD",
+            "graveyardState": "value-19"
+          },
+          "isArchived": false,
+          "isPinned": false,
+          "sortValue": "value-33",
+          "annotationsGroup": {
+            "kind": "notes#annotationsGroup"
+          },
+          "lastModifierEmail": "value-22",
+          "moved": "value-5",
+          "xplatModel": true,
+          "representation": "value-23"
+        }
+      ],
+      "truncated": false,
+      "incremental": true,
+      "upgradeRecommended": false,
+      "forceFullResync": false,
+      "writeResults": [
+        {
+          "id": "value-29",
+          "status": "SUCCESS"
+        }
+      ]
+    }
+  },
+  "67": {
+    "request": {
+      "nodes": [
+        {
+          "id": "value-24",
+          "kind": "notes#node",
+          "parentId": "root",
+          "timestamps": {
+            "kind": "notes#timestamps",
+            "created": "2030-01-02T03:04:05.000Z",
+            "deleted": "1970-01-01T00:00:00.000Z",
+            "trashed": "2030-01-02T03:04:05.000Z",
+            "updated": "2030-01-02T03:04:05.000Z",
+            "userEdited": "2030-01-02T03:04:05.000Z"
+          },
+          "type": "NOTE",
+          "trashState": 1,
+          "serverId": "value-25",
+          "deletionState": 0,
+          "sortValue": 88080385,
+          "baseVersion": "value-6",
+          "title": "",
+          "isArchived": false,
+          "isPinned": false,
+          "nodeSettings": {
+            "graveyardState": "value-19"
+          },
+          "tasks": [],
+          "clientChanges": {
+            "clientRevision": "value-27",
+            "commandBundles": []
+          }
+        }
+      ]
+    },
+    "response": {
+      "kind": "value-9",
+      "nodes": [
+        {
+          "kind": "notes#node",
+          "id": "value-24",
+          "serverId": "value-25",
+          "parentId": "root",
+          "type": "NOTE",
+          "timestamps": {
+            "kind": "notes#timestamps",
+            "created": "2030-01-02T03:04:05.000Z",
+            "updated": "2030-01-02T03:04:05.000Z",
+            "trashed": "2030-01-02T03:04:05.000Z",
+            "userEdited": "2030-01-02T03:04:05.000Z"
+          },
+          "title": "",
+          "nodeSettings": {
+            "newListItemPlacement": "BOTTOM",
+            "checkedListItemsPolicy": "GRAVEYARD",
+            "graveyardState": "value-19"
+          },
+          "isArchived": false,
+          "isPinned": false,
+          "sortValue": "value-34",
+          "annotationsGroup": {
+            "kind": "notes#annotationsGroup"
+          },
+          "lastModifierEmail": "value-22",
+          "moved": "value-5",
+          "xplatModel": true,
+          "representation": "value-23"
+        }
+      ],
+      "truncated": false,
+      "incremental": true,
+      "upgradeRecommended": false,
+      "forceFullResync": false,
+      "writeResults": [
+        {
+          "id": "value-24",
+          "status": "SUCCESS"
+        }
+      ]
+    }
+  }
+}
